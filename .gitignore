@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+build/
+build_fixed/
+dist/
+dist_fixed/
+*.spec
+*.exe
+*.zip
+*.log
+*.bak
+*.tmp
+# 个人学习进度与笔记
+hot100_progress*.json
+# 授权题干与缓存资源，不随源码公开
+official_content*.json
+official_assets/
+cache/
